@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T12:00:19.627407",
+    "generated_at": "2026-12-06T12:00:19.115649",
     "generator": "Interactive Internet Plan Advisor Data Fetcher",
     "version": "1.0",
     "count": 92
@@ -112,11 +112,6 @@
       "website": "https://mphone.com.au/"
     },
     {
-      "id": 144,
-      "name": "VEETEL",
-      "website": "http://www.veetel.com.au/"
-    },
-    {
       "id": 96,
       "name": "MOOSE MOBILE",
       "website": "https://moosemobile.com.au/"
@@ -140,6 +135,11 @@
       "id": 147,
       "name": "VOIPEX",
       "website": "https://www.voipex.com.au/"
+    },
+    {
+      "id": 144,
+      "name": "VEETEL",
+      "website": "http://www.veetel.com.au/"
     },
     {
       "id": 117,

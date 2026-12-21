@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T12:00:17.055810",
+    "generated_at": "2026-12-21T12:00:20.538500",
     "generator": "Interactive Internet Plan Advisor Data Fetcher",
     "version": "1.0",
     "count": 90
@@ -57,11 +57,6 @@
       "website": "http://occom.com.au/"
     },
     {
-      "id": 177,
-      "name": "OCEANDIGI",
-      "website": "https://oceandigi.com.au/"
-    },
-    {
       "id": 42,
       "name": "CMOBILE",
       "website": "https://www.cmobile.com.au/"
@@ -70,11 +65,6 @@
       "id": 88,
       "name": "LIZZY INTERNET",
       "website": "https://www.lizzy.com.au/"
-    },
-    {
-      "id": 156,
-      "name": "8NETWORKS",
-      "website": "https://8networks.com.au/"
     },
     {
       "id": 52,
@@ -157,11 +147,6 @@
       "website": "https://swoop.com.au/"
     },
     {
-      "id": 142,
-      "name": "URL NETWORKS",
-      "website": "http://www.url.net.au/"
-    },
-    {
       "id": 74,
       "name": "INSPIRED BROADBAND",
       "website": "http://www.inspiredbroadband.com.au/"
@@ -170,6 +155,11 @@
       "id": 158,
       "name": "MAXO TELECOMMUNICATIONS",
       "website": "https://www.maxo.com.au/"
+    },
+    {
+      "id": 142,
+      "name": "URL NETWORKS",
+      "website": "http://www.url.net.au/"
     },
     {
       "id": 122,
@@ -202,6 +192,11 @@
       "website": "https://www.koganinternet.com.au/"
     },
     {
+      "id": 177,
+      "name": "OCEANDIGI",
+      "website": "https://oceandigi.com.au/"
+    },
+    {
       "id": 182,
       "name": "PURPLE CONNECT",
       "website": "https://www.elgas.com.au/purple-connect/"
@@ -232,14 +227,14 @@
       "website": "https://10mates.com.au/"
     },
     {
-      "id": 85,
-      "name": "LEAPTEL",
-      "website": "https://leaptel.com.au/"
-    },
-    {
       "id": 27,
       "name": "BELONG",
       "website": "https://www.belong.com.au/"
+    },
+    {
+      "id": 85,
+      "name": "LEAPTEL",
+      "website": "https://leaptel.com.au/"
     },
     {
       "id": 89,
@@ -267,11 +262,6 @@
       "website": "https://www.aussiebroadband.com.au/"
     },
     {
-      "id": 103,
-      "name": "NEW SPROUT",
-      "website": "https://www.newsprout.com.au/"
-    },
-    {
       "id": 15,
       "name": "AQUA MOBILE",
       "website": "https://www.aquamobile.net.au/"
@@ -297,14 +287,19 @@
       "website": "https://www.myowntel.net.au/"
     },
     {
-      "id": 164,
-      "name": "VALVE NETWORKS",
-      "website": "https://valvenetworks.com.au/"
+      "id": 103,
+      "name": "NEW SPROUT",
+      "website": "https://www.newsprout.com.au/"
     },
     {
       "id": 120,
       "name": "SKYMESH",
       "website": "https://www.skymesh.net.au/"
+    },
+    {
+      "id": 164,
+      "name": "VALVE NETWORKS",
+      "website": "https://valvenetworks.com.au/"
     },
     {
       "id": 72,
@@ -350,6 +345,11 @@
       "id": 167,
       "name": "NATAN",
       "website": "https://natan.com.au/"
+    },
+    {
+      "id": 156,
+      "name": "8NETWORKS",
+      "website": "https://8networks.com.au/"
     },
     {
       "id": 110,

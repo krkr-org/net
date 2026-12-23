@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-22T12:00:18.706415",
+    "generated_at": "2026-12-23T12:00:17.845399",
     "generator": "Interactive Internet Plan Advisor Data Fetcher",
     "version": "1.0",
     "count": 90
@@ -122,14 +122,14 @@
       "website": "https://www.infinetbroadband.com.au/"
     },
     {
-      "id": 112,
-      "name": "PEAR",
-      "website": "https://peartelco.com.au/"
-    },
-    {
       "id": 147,
       "name": "VOIPEX",
       "website": "https://www.voipex.com.au/"
+    },
+    {
+      "id": 112,
+      "name": "PEAR",
+      "website": "https://peartelco.com.au/"
     },
     {
       "id": 117,
@@ -147,6 +147,11 @@
       "website": "https://swoop.com.au/"
     },
     {
+      "id": 142,
+      "name": "URL NETWORKS",
+      "website": "http://www.url.net.au/"
+    },
+    {
       "id": 74,
       "name": "INSPIRED BROADBAND",
       "website": "http://www.inspiredbroadband.com.au/"
@@ -155,11 +160,6 @@
       "id": 158,
       "name": "MAXO TELECOMMUNICATIONS",
       "website": "https://www.maxo.com.au/"
-    },
-    {
-      "id": 142,
-      "name": "URL NETWORKS",
-      "website": "http://www.url.net.au/"
     },
     {
       "id": 122,
@@ -262,6 +262,11 @@
       "website": "https://www.aussiebroadband.com.au/"
     },
     {
+      "id": 64,
+      "name": "GOINTERNET",
+      "website": "http://www.gointernet.net.au/"
+    },
+    {
       "id": 15,
       "name": "AQUA MOBILE",
       "website": "https://www.aquamobile.net.au/"
@@ -277,11 +282,6 @@
       "website": "http://fantel.com.au/"
     },
     {
-      "id": 64,
-      "name": "GOINTERNET",
-      "website": "http://www.gointernet.net.au/"
-    },
-    {
       "id": 101,
       "name": "MYOWN TEL",
       "website": "https://www.myowntel.net.au/"
@@ -292,14 +292,14 @@
       "website": "https://www.newsprout.com.au/"
     },
     {
-      "id": 120,
-      "name": "SKYMESH",
-      "website": "https://www.skymesh.net.au/"
-    },
-    {
       "id": 164,
       "name": "VALVE NETWORKS",
       "website": "https://valvenetworks.com.au/"
+    },
+    {
+      "id": 120,
+      "name": "SKYMESH",
+      "website": "https://www.skymesh.net.au/"
     },
     {
       "id": 72,
@@ -312,19 +312,14 @@
       "website": "https://www.tpg.com.au/"
     },
     {
-      "id": 41,
-      "name": "CLICK ACCESS",
-      "website": "https://www.clickaccess.com.au/"
-    },
-    {
       "id": 67,
       "name": "NEXEE",
       "website": "https://nexee.au"
     },
     {
-      "id": 77,
-      "name": "IPRIMUS - 1300 FIBRE 1",
-      "website": "https://www.iprimus.com.au/"
+      "id": 41,
+      "name": "CLICK ACCESS",
+      "website": "https://www.clickaccess.com.au/"
     },
     {
       "id": 90,
@@ -345,6 +340,11 @@
       "id": 167,
       "name": "NATAN",
       "website": "https://natan.com.au/"
+    },
+    {
+      "id": 77,
+      "name": "IPRIMUS - 1300 FIBRE 1",
+      "website": "https://www.iprimus.com.au/"
     },
     {
       "id": 156,

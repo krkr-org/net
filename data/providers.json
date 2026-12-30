@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T12:00:19.419788",
+    "generated_at": "2026-12-30T12:00:17.711742",
     "generator": "Interactive Internet Plan Advisor Data Fetcher",
     "version": "1.0",
     "count": 90
@@ -22,14 +22,14 @@
       "website": "https://www.telsim.com.au/"
     },
     {
-      "id": 154,
-      "name": "IT'S FUBAR",
-      "website": "https://www.itsfubar.com.au/"
-    },
-    {
       "id": 169,
       "name": "ARCTEL",
       "website": "https://arctel.com.au/"
+    },
+    {
+      "id": 154,
+      "name": "IT'S FUBAR",
+      "website": "https://www.itsfubar.com.au/"
     },
     {
       "id": 160,
@@ -55,6 +55,11 @@
       "id": 108,
       "name": "OCCOM",
       "website": "http://occom.com.au/"
+    },
+    {
+      "id": 177,
+      "name": "OCEANDIGI",
+      "website": "https://oceandigi.com.au/"
     },
     {
       "id": 42,
@@ -192,11 +197,6 @@
       "website": "https://www.koganinternet.com.au/"
     },
     {
-      "id": 177,
-      "name": "OCEANDIGI",
-      "website": "https://oceandigi.com.au/"
-    },
-    {
       "id": 182,
       "name": "PURPLE CONNECT",
       "website": "https://www.elgas.com.au/purple-connect/"
@@ -272,11 +272,6 @@
       "website": "https://ausinternet.com.au/"
     },
     {
-      "id": 103,
-      "name": "NEW SPROUT",
-      "website": "https://www.newsprout.com.au/"
-    },
-    {
       "id": 55,
       "name": "FANTEL",
       "website": "http://fantel.com.au/"
@@ -290,6 +285,11 @@
       "id": 101,
       "name": "MYOWN TEL",
       "website": "https://www.myowntel.net.au/"
+    },
+    {
+      "id": 103,
+      "name": "NEW SPROUT",
+      "website": "https://www.newsprout.com.au/"
     },
     {
       "id": 120,

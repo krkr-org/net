@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "generated_at": "2027-01-01T12:00:19.006031",
+    "generated_at": "2027-01-02T12:00:18.812339",
     "generator": "Interactive Internet Plan Advisor Data Fetcher",
     "version": "1.0",
-    "count": 406
+    "count": 386
   },
   "data": [
     {
@@ -26,26 +26,7 @@
       "last_updated": null
     },
     {
-      "id": 168231,
-      "provider_id": 156,
-      "provider_name": "8NETWORKS",
-      "provider_website": "https://8networks.com.au/",
-      "plan_name": "Home Fast 25/10",
-      "monthly_price": 59.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 25,
-      "upload_speed": 8,
-      "speed_tier": "25/10",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 51.0,
-      "promo_duration": 1,
-      "promo_details": "$51.00 off 1mo",
-      "last_updated": null
-    },
-    {
-      "id": 168789,
+      "id": 169923,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -64,7 +45,7 @@
       "last_updated": null
     },
     {
-      "id": 168175,
+      "id": 169306,
       "provider_id": 144,
       "provider_name": "VEETEL",
       "provider_website": "http://www.veetel.com.au/",
@@ -83,7 +64,7 @@
       "last_updated": null
     },
     {
-      "id": 168035,
+      "id": 169174,
       "provider_id": 96,
       "provider_name": "MOOSE MOBILE",
       "provider_website": "https://moosemobile.com.au/",
@@ -102,7 +83,7 @@
       "last_updated": null
     },
     {
-      "id": 168373,
+      "id": 169503,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
@@ -121,7 +102,7 @@
       "last_updated": null
     },
     {
-      "id": 168184,
+      "id": 169315,
       "provider_id": 147,
       "provider_name": "VOIPEX",
       "provider_website": "https://www.voipex.com.au/",
@@ -140,7 +121,7 @@
       "last_updated": null
     },
     {
-      "id": 168240,
+      "id": 169370,
       "provider_id": 157,
       "provider_name": "ELEVATE",
       "provider_website": "https://www.elevateinternet.com.au/",
@@ -159,7 +140,7 @@
       "last_updated": null
     },
     {
-      "id": 168562,
+      "id": 169697,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -178,7 +159,7 @@
       "last_updated": null
     },
     {
-      "id": 168569,
+      "id": 169704,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -197,7 +178,7 @@
       "last_updated": null
     },
     {
-      "id": 167891,
+      "id": 169034,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -216,7 +197,7 @@
       "last_updated": null
     },
     {
-      "id": 168783,
+      "id": 169917,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -225,7 +206,7 @@
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 25,
-      "upload_speed": 10,
+      "upload_speed": 8,
       "speed_tier": "25/10",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -235,7 +216,7 @@
       "last_updated": null
     },
     {
-      "id": 168176,
+      "id": 169307,
       "provider_id": 144,
       "provider_name": "VEETEL",
       "provider_website": "http://www.veetel.com.au/",
@@ -254,7 +235,7 @@
       "last_updated": null
     },
     {
-      "id": 168133,
+      "id": 169264,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -263,7 +244,7 @@
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 25,
-      "upload_speed": 10,
+      "upload_speed": 9,
       "speed_tier": "25/10",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -273,7 +254,7 @@
       "last_updated": null
     },
     {
-      "id": 168425,
+      "id": 169555,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -292,7 +273,7 @@
       "last_updated": null
     },
     {
-      "id": 168429,
+      "id": 169559,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -311,7 +292,7 @@
       "last_updated": null
     },
     {
-      "id": 168879,
+      "id": 170014,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -330,7 +311,7 @@
       "last_updated": null
     },
     {
-      "id": 168120,
+      "id": 169260,
       "provider_id": 122,
       "provider_name": "SPINTEL",
       "provider_website": "https://www.spintel.net.au/",
@@ -349,7 +330,7 @@
       "last_updated": null
     },
     {
-      "id": 168374,
+      "id": 169504,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
@@ -368,7 +349,7 @@
       "last_updated": null
     },
     {
-      "id": 167950,
+      "id": 169089,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -387,7 +368,7 @@
       "last_updated": null
     },
     {
-      "id": 168484,
+      "id": 169613,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -406,7 +387,7 @@
       "last_updated": null
     },
     {
-      "id": 168273,
+      "id": 169403,
       "provider_id": 161,
       "provider_name": "AMAYSIM",
       "provider_website": "https://www.amaysim.com.au/",
@@ -444,7 +425,7 @@
       "last_updated": null
     },
     {
-      "id": 168624,
+      "id": 169759,
       "provider_id": 177,
       "provider_name": "OCEANDIGI",
       "provider_website": "https://oceandigi.com.au/",
@@ -463,7 +444,7 @@
       "last_updated": null
     },
     {
-      "id": 168894,
+      "id": 170029,
       "provider_id": 182,
       "provider_name": "PURPLE CONNECT",
       "provider_website": "https://www.elgas.com.au/purple-connect/",
@@ -482,7 +463,7 @@
       "last_updated": null
     },
     {
-      "id": 168261,
+      "id": 169391,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -501,7 +482,7 @@
       "last_updated": null
     },
     {
-      "id": 168134,
+      "id": 169265,
       "provider_id": 130,
       "provider_name": "TANGERINE TELECOM",
       "provider_website": "https://www.tangerine.com.au/",
@@ -520,7 +501,7 @@
       "last_updated": null
     },
     {
-      "id": 167857,
+      "id": 169000,
       "provider_id": 48,
       "provider_name": "DODO",
       "provider_website": "https://www.dodo.com/",
@@ -539,7 +520,7 @@
       "last_updated": null
     },
     {
-      "id": 167863,
+      "id": 169006,
       "provider_id": 48,
       "provider_name": "DODO",
       "provider_website": "https://www.dodo.com/",
@@ -558,7 +539,7 @@
       "last_updated": null
     },
     {
-      "id": 167778,
+      "id": 168921,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
@@ -577,18 +558,18 @@
       "last_updated": null
     },
     {
-      "id": 168378,
+      "id": 169508,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
-      "plan_name": "Standard 25",
+      "plan_name": "Fixed Wireless Standard 25",
       "monthly_price": 74.95,
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 25,
       "upload_speed": 5,
       "speed_tier": "25/5",
-      "fixed_wireless": false,
+      "fixed_wireless": true,
       "promo_type": "discount",
       "promo_value": 30.0,
       "promo_duration": 6,
@@ -596,26 +577,7 @@
       "last_updated": null
     },
     {
-      "id": 167756,
-      "provider_id": 1,
-      "provider_name": "10MATES",
-      "provider_website": "https://10mates.com.au/",
-      "plan_name": "Zero Frills 12",
-      "monthly_price": 74.99,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 12,
-      "upload_speed": 1,
-      "speed_tier": "12/1",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 10.0,
-      "promo_duration": 1,
-      "promo_details": "$10.00 off 1mo",
-      "last_updated": null
-    },
-    {
-      "id": 167982,
+      "id": 169121,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -634,7 +596,7 @@
       "last_updated": null
     },
     {
-      "id": 168069,
+      "id": 169208,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -643,7 +605,7 @@
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 25,
-      "upload_speed": 8,
+      "upload_speed": 9,
       "speed_tier": "25/10",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -653,7 +615,7 @@
       "last_updated": null
     },
     {
-      "id": 168185,
+      "id": 169316,
       "provider_id": 147,
       "provider_name": "VOIPEX",
       "provider_website": "https://www.voipex.com.au/",
@@ -672,7 +634,7 @@
       "last_updated": null
     },
     {
-      "id": 168408,
+      "id": 169538,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -691,7 +653,7 @@
       "last_updated": null
     },
     {
-      "id": 168535,
+      "id": 169668,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -710,26 +672,7 @@
       "last_updated": null
     },
     {
-      "id": 167757,
-      "provider_id": 1,
-      "provider_name": "10MATES",
-      "provider_website": "https://10mates.com.au/",
-      "plan_name": "Zero Frills 25",
-      "monthly_price": 76.99,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 25,
-      "upload_speed": 10,
-      "speed_tier": "25/10",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 10.0,
-      "promo_duration": 1,
-      "promo_details": "$10.00 off 1mo",
-      "last_updated": null
-    },
-    {
-      "id": 168204,
+      "id": 169335,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -748,7 +691,7 @@
       "last_updated": null
     },
     {
-      "id": 168410,
+      "id": 169540,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -767,7 +710,7 @@
       "last_updated": null
     },
     {
-      "id": 168393,
+      "id": 169523,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -805,7 +748,7 @@
       "last_updated": null
     },
     {
-      "id": 167878,
+      "id": 169021,
       "provider_id": 55,
       "provider_name": "FANTEL",
       "provider_website": "http://fantel.com.au/",
@@ -824,7 +767,7 @@
       "last_updated": null
     },
     {
-      "id": 168043,
+      "id": 169182,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -843,7 +786,7 @@
       "last_updated": null
     },
     {
-      "id": 168430,
+      "id": 169560,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -862,7 +805,7 @@
       "last_updated": null
     },
     {
-      "id": 168116,
+      "id": 169256,
       "provider_id": 120,
       "provider_name": "SKYMESH",
       "provider_website": "https://www.skymesh.net.au/",
@@ -881,26 +824,7 @@
       "last_updated": null
     },
     {
-      "id": 167946,
-      "provider_id": 72,
-      "provider_name": "IINET",
-      "provider_website": "https://www.iinet.net.au/",
-      "plan_name": "NBN25",
-      "monthly_price": 79.99,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 25,
-      "upload_speed": 8,
-      "speed_tier": "25/10",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 20.0,
-      "promo_duration": 6,
-      "promo_details": "$20.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 168166,
+      "id": 169297,
       "provider_id": 138,
       "provider_name": "TPG",
       "provider_website": "https://www.tpg.com.au/",
@@ -919,7 +843,7 @@
       "last_updated": null
     },
     {
-      "id": 168485,
+      "id": 169614,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -938,7 +862,7 @@
       "last_updated": null
     },
     {
-      "id": 168024,
+      "id": 169163,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -957,7 +881,7 @@
       "last_updated": null
     },
     {
-      "id": 168756,
+      "id": 169890,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -976,7 +900,7 @@
       "last_updated": null
     },
     {
-      "id": 168845,
+      "id": 169980,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -1014,7 +938,7 @@
       "last_updated": null
     },
     {
-      "id": 167951,
+      "id": 169090,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -1033,7 +957,7 @@
       "last_updated": null
     },
     {
-      "id": 168177,
+      "id": 169308,
       "provider_id": 144,
       "provider_name": "VEETEL",
       "provider_website": "http://www.veetel.com.au/",
@@ -1071,7 +995,7 @@
       "last_updated": null
     },
     {
-      "id": 168656,
+      "id": 169790,
       "provider_id": 20,
       "provider_name": "AUSSIE BROADBAND",
       "provider_website": "https://www.aussiebroadband.com.au/",
@@ -1090,7 +1014,7 @@
       "last_updated": null
     },
     {
-      "id": 168686,
+      "id": 169820,
       "provider_id": 20,
       "provider_name": "AUSSIE BROADBAND",
       "provider_website": "https://www.aussiebroadband.com.au/",
@@ -1109,7 +1033,7 @@
       "last_updated": null
     },
     {
-      "id": 168036,
+      "id": 169175,
       "provider_id": 96,
       "provider_name": "MOOSE MOBILE",
       "provider_website": "https://moosemobile.com.au/",
@@ -1128,7 +1052,7 @@
       "last_updated": null
     },
     {
-      "id": 168268,
+      "id": 169398,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -1147,7 +1071,7 @@
       "last_updated": null
     },
     {
-      "id": 168426,
+      "id": 169556,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -1166,7 +1090,7 @@
       "last_updated": null
     },
     {
-      "id": 168880,
+      "id": 170015,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -1185,45 +1109,7 @@
       "last_updated": null
     },
     {
-      "id": 168881,
-      "provider_id": 128,
-      "provider_name": "SWOOP",
-      "provider_website": "https://swoop.com.au/",
-      "plan_name": "Business nbn 50/20",
-      "monthly_price": 84.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 50,
-      "upload_speed": 20,
-      "speed_tier": "50/20",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 15.0,
-      "promo_duration": 6,
-      "promo_details": "$15.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 168885,
-      "provider_id": 128,
-      "provider_name": "SWOOP",
-      "provider_website": "https://swoop.com.au/",
-      "plan_name": "Swoop Business Fixed Wireless 70/20",
-      "monthly_price": 84.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 70,
-      "upload_speed": 20,
-      "speed_tier": "70/20",
-      "fixed_wireless": true,
-      "promo_type": "discount",
-      "promo_value": 15.0,
-      "promo_duration": 6,
-      "promo_details": "$15.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 167892,
+      "id": 169035,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -1242,7 +1128,7 @@
       "last_updated": null
     },
     {
-      "id": 168784,
+      "id": 169918,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -1251,7 +1137,7 @@
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 50,
-      "upload_speed": 20,
+      "upload_speed": 17,
       "speed_tier": "50/20",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -1261,7 +1147,7 @@
       "last_updated": null
     },
     {
-      "id": 168790,
+      "id": 169924,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -1280,7 +1166,7 @@
       "last_updated": null
     },
     {
-      "id": 167779,
+      "id": 168922,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
@@ -1299,7 +1185,7 @@
       "last_updated": null
     },
     {
-      "id": 168375,
+      "id": 169505,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
@@ -1318,18 +1204,18 @@
       "last_updated": null
     },
     {
-      "id": 168379,
+      "id": 169509,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
-      "plan_name": "Plus",
+      "plan_name": "Fixed Wireless Plus",
       "monthly_price": 84.95,
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 100,
       "upload_speed": 20,
       "speed_tier": "100/20",
-      "fixed_wireless": false,
+      "fixed_wireless": true,
       "promo_type": "discount",
       "promo_value": 30.0,
       "promo_duration": 6,
@@ -1356,26 +1242,7 @@
       "last_updated": null
     },
     {
-      "id": 167758,
-      "provider_id": 1,
-      "provider_name": "10MATES",
-      "provider_website": "https://10mates.com.au/",
-      "plan_name": "Zero Frills 50",
-      "monthly_price": 84.99,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 50,
-      "upload_speed": 20,
-      "speed_tier": "50/20",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 10.0,
-      "promo_duration": 1,
-      "promo_details": "$10.00 off 1mo",
-      "last_updated": null
-    },
-    {
-      "id": 168274,
+      "id": 169404,
       "provider_id": 161,
       "provider_name": "AMAYSIM",
       "provider_website": "https://www.amaysim.com.au/",
@@ -1394,7 +1261,7 @@
       "last_updated": null
     },
     {
-      "id": 168563,
+      "id": 169698,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -1413,7 +1280,7 @@
       "last_updated": null
     },
     {
-      "id": 168568,
+      "id": 169703,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -1432,7 +1299,7 @@
       "last_updated": null
     },
     {
-      "id": 168570,
+      "id": 169705,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -1451,7 +1318,7 @@
       "last_updated": null
     },
     {
-      "id": 168895,
+      "id": 170030,
       "provider_id": 182,
       "provider_name": "PURPLE CONNECT",
       "provider_website": "https://www.elgas.com.au/purple-connect/",
@@ -1508,7 +1375,7 @@
       "last_updated": null
     },
     {
-      "id": 168037,
+      "id": 169176,
       "provider_id": 96,
       "provider_name": "MOOSE MOBILE",
       "provider_website": "https://moosemobile.com.au/",
@@ -1527,7 +1394,7 @@
       "last_updated": null
     },
     {
-      "id": 168038,
+      "id": 169177,
       "provider_id": 96,
       "provider_name": "MOOSE MOBILE",
       "provider_website": "https://moosemobile.com.au/",
@@ -1546,7 +1413,7 @@
       "last_updated": null
     },
     {
-      "id": 167858,
+      "id": 169001,
       "provider_id": 48,
       "provider_name": "DODO",
       "provider_website": "https://www.dodo.com/",
@@ -1565,7 +1432,7 @@
       "last_updated": null
     },
     {
-      "id": 167864,
+      "id": 169007,
       "provider_id": 48,
       "provider_name": "DODO",
       "provider_website": "https://www.dodo.com/",
@@ -1603,7 +1470,7 @@
       "last_updated": null
     },
     {
-      "id": 167983,
+      "id": 169122,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -1622,7 +1489,7 @@
       "last_updated": null
     },
     {
-      "id": 168289,
+      "id": 169419,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -1641,7 +1508,7 @@
       "last_updated": null
     },
     {
-      "id": 168536,
+      "id": 169669,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -1660,7 +1527,7 @@
       "last_updated": null
     },
     {
-      "id": 168623,
+      "id": 169758,
       "provider_id": 177,
       "provider_name": "OCEANDIGI",
       "provider_website": "https://oceandigi.com.au/",
@@ -1679,7 +1546,7 @@
       "last_updated": null
     },
     {
-      "id": 168889,
+      "id": 170024,
       "provider_id": 181,
       "provider_name": "1ST ENERGY",
       "provider_website": "https://internet.1stenergy.com.au/",
@@ -1698,7 +1565,7 @@
       "last_updated": null
     },
     {
-      "id": 167894,
+      "id": 169037,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -1717,7 +1584,7 @@
       "last_updated": null
     },
     {
-      "id": 167895,
+      "id": 169038,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -1736,7 +1603,7 @@
       "last_updated": null
     },
     {
-      "id": 168279,
+      "id": 169409,
       "provider_id": 130,
       "provider_name": "TANGERINE TELECOM",
       "provider_website": "https://www.tangerine.com.au/",
@@ -1755,7 +1622,7 @@
       "last_updated": null
     },
     {
-      "id": 168786,
+      "id": 169920,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -1793,7 +1660,7 @@
       "last_updated": null
     },
     {
-      "id": 167879,
+      "id": 169022,
       "provider_id": 55,
       "provider_name": "FANTEL",
       "provider_website": "http://fantel.com.au/",
@@ -1812,26 +1679,7 @@
       "last_updated": null
     },
     {
-      "id": 168139,
-      "provider_id": 133,
-      "provider_name": "TELSTRA",
-      "provider_website": "https://www.telstra.com.au/",
-      "plan_name": "Basic nbn® Internet Only",
-      "monthly_price": 89.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 25,
-      "upload_speed": 5,
-      "speed_tier": "25/5",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 44.5,
-      "promo_duration": 2,
-      "promo_details": "$44.50 off 2mo",
-      "last_updated": null
-    },
-    {
-      "id": 168140,
+      "id": 169270,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -1850,7 +1698,26 @@
       "last_updated": null
     },
     {
-      "id": 168205,
+      "id": 169271,
+      "provider_id": 133,
+      "provider_name": "TELSTRA",
+      "provider_website": "https://www.telstra.com.au/",
+      "plan_name": "Basic nbn® Internet Only",
+      "monthly_price": 89.0,
+      "setup_fee": 0,
+      "contract_length": 0,
+      "download_speed": 25,
+      "upload_speed": 5,
+      "speed_tier": "25/5",
+      "fixed_wireless": false,
+      "promo_type": "discount",
+      "promo_value": 44.5,
+      "promo_duration": 2,
+      "promo_details": "$44.50 off 2mo",
+      "last_updated": null
+    },
+    {
+      "id": 169336,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -1869,7 +1736,7 @@
       "last_updated": null
     },
     {
-      "id": 168411,
+      "id": 169541,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -1888,7 +1755,7 @@
       "last_updated": null
     },
     {
-      "id": 168571,
+      "id": 169706,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -1907,7 +1774,7 @@
       "last_updated": null
     },
     {
-      "id": 168808,
+      "id": 169942,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -1926,7 +1793,7 @@
       "last_updated": null
     },
     {
-      "id": 168121,
+      "id": 169261,
       "provider_id": 122,
       "provider_name": "SPINTEL",
       "provider_website": "https://www.spintel.net.au/",
@@ -1945,18 +1812,18 @@
       "last_updated": null
     },
     {
-      "id": 168380,
+      "id": 169510,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
-      "plan_name": "Home Fast",
+      "plan_name": "Fixed Wireless Home Fast",
       "monthly_price": 89.95,
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 250,
       "upload_speed": 20,
       "speed_tier": "250/20",
-      "fixed_wireless": false,
+      "fixed_wireless": true,
       "promo_type": "discount",
       "promo_value": 30.0,
       "promo_duration": 6,
@@ -1964,26 +1831,7 @@
       "last_updated": null
     },
     {
-      "id": 167947,
-      "provider_id": 72,
-      "provider_name": "IINET",
-      "provider_website": "https://www.iinet.net.au/",
-      "plan_name": "NBN50",
-      "monthly_price": 89.99,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 50,
-      "upload_speed": 17,
-      "speed_tier": "50/20",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 20.0,
-      "promo_duration": 6,
-      "promo_details": "$20.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 167952,
+      "id": 169091,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -2002,7 +1850,7 @@
       "last_updated": null
     },
     {
-      "id": 167953,
+      "id": 169092,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -2021,7 +1869,7 @@
       "last_updated": null
     },
     {
-      "id": 168167,
+      "id": 169298,
       "provider_id": 138,
       "provider_name": "TPG",
       "provider_website": "https://www.tpg.com.au/",
@@ -2040,7 +1888,7 @@
       "last_updated": null
     },
     {
-      "id": 168486,
+      "id": 169615,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -2059,7 +1907,7 @@
       "last_updated": null
     },
     {
-      "id": 168487,
+      "id": 169616,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -2078,7 +1926,7 @@
       "last_updated": null
     },
     {
-      "id": 168490,
+      "id": 169619,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -2097,26 +1945,7 @@
       "last_updated": null
     },
     {
-      "id": 167761,
-      "provider_id": 1,
-      "provider_name": "10MATES",
-      "provider_website": "https://10mates.com.au/",
-      "plan_name": "Pro 25",
-      "monthly_price": 90.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 25,
-      "upload_speed": 10,
-      "speed_tier": "25/10",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 10.0,
-      "promo_duration": 1,
-      "promo_details": "$10.00 off 1mo",
-      "last_updated": null
-    },
-    {
-      "id": 168025,
+      "id": 169164,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -2124,8 +1953,8 @@
       "monthly_price": 90.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 50,
-      "upload_speed": 20,
+      "download_speed": 49,
+      "upload_speed": 19,
       "speed_tier": "50/20",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -2135,7 +1964,7 @@
       "last_updated": null
     },
     {
-      "id": 168068,
+      "id": 169207,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -2144,7 +1973,7 @@
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 50,
-      "upload_speed": 17,
+      "upload_speed": 18,
       "speed_tier": "50/20",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -2154,7 +1983,7 @@
       "last_updated": null
     },
     {
-      "id": 168186,
+      "id": 169317,
       "provider_id": 147,
       "provider_name": "VOIPEX",
       "provider_website": "https://www.voipex.com.au/",
@@ -2173,7 +2002,7 @@
       "last_updated": null
     },
     {
-      "id": 168190,
+      "id": 169321,
       "provider_id": 147,
       "provider_name": "VOIPEX",
       "provider_website": "https://www.voipex.com.au/",
@@ -2192,7 +2021,7 @@
       "last_updated": null
     },
     {
-      "id": 168241,
+      "id": 169371,
       "provider_id": 157,
       "provider_name": "ELEVATE",
       "provider_website": "https://www.elevateinternet.com.au/",
@@ -2211,7 +2040,7 @@
       "last_updated": null
     },
     {
-      "id": 168275,
+      "id": 169405,
       "provider_id": 161,
       "provider_name": "AMAYSIM",
       "provider_website": "https://www.amaysim.com.au/",
@@ -2230,7 +2059,7 @@
       "last_updated": null
     },
     {
-      "id": 168276,
+      "id": 169406,
       "provider_id": 161,
       "provider_name": "AMAYSIM",
       "provider_website": "https://www.amaysim.com.au/",
@@ -2249,7 +2078,7 @@
       "last_updated": null
     },
     {
-      "id": 168407,
+      "id": 169537,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -2268,7 +2097,7 @@
       "last_updated": null
     },
     {
-      "id": 168746,
+      "id": 169880,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -2306,7 +2135,7 @@
       "last_updated": null
     },
     {
-      "id": 168596,
+      "id": 169731,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -2325,7 +2154,7 @@
       "last_updated": null
     },
     {
-      "id": 168135,
+      "id": 169266,
       "provider_id": 130,
       "provider_name": "TANGERINE TELECOM",
       "provider_website": "https://www.tangerine.com.au/",
@@ -2344,7 +2173,7 @@
       "last_updated": null
     },
     {
-      "id": 168280,
+      "id": 169410,
       "provider_id": 130,
       "provider_name": "TANGERINE TELECOM",
       "provider_website": "https://www.tangerine.com.au/",
@@ -2352,8 +2181,8 @@
       "monthly_price": 92.9,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 250,
-      "upload_speed": 20,
+      "download_speed": 200,
+      "upload_speed": 8,
       "speed_tier": "250/20",
       "fixed_wireless": true,
       "promo_type": "discount",
@@ -2363,7 +2192,7 @@
       "last_updated": null
     },
     {
-      "id": 167859,
+      "id": 169002,
       "provider_id": 48,
       "provider_name": "DODO",
       "provider_website": "https://www.dodo.com/",
@@ -2382,7 +2211,7 @@
       "last_updated": null
     },
     {
-      "id": 167860,
+      "id": 169003,
       "provider_id": 48,
       "provider_name": "DODO",
       "provider_website": "https://www.dodo.com/",
@@ -2420,7 +2249,7 @@
       "last_updated": null
     },
     {
-      "id": 168044,
+      "id": 169183,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -2439,7 +2268,7 @@
       "last_updated": null
     },
     {
-      "id": 168383,
+      "id": 169513,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -2458,7 +2287,7 @@
       "last_updated": null
     },
     {
-      "id": 168269,
+      "id": 169399,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -2477,7 +2306,7 @@
       "last_updated": null
     },
     {
-      "id": 168416,
+      "id": 169546,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -2496,7 +2325,7 @@
       "last_updated": null
     },
     {
-      "id": 168431,
+      "id": 169561,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -2515,7 +2344,7 @@
       "last_updated": null
     },
     {
-      "id": 168862,
+      "id": 169997,
       "provider_id": 122,
       "provider_name": "SPINTEL",
       "provider_website": "https://www.spintel.net.au/",
@@ -2534,7 +2363,7 @@
       "last_updated": null
     },
     {
-      "id": 168878,
+      "id": 170013,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -2572,7 +2401,7 @@
       "last_updated": null
     },
     {
-      "id": 167893,
+      "id": 169036,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -2591,7 +2420,7 @@
       "last_updated": null
     },
     {
-      "id": 168791,
+      "id": 169925,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -2610,7 +2439,7 @@
       "last_updated": null
     },
     {
-      "id": 168792,
+      "id": 169926,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -2629,7 +2458,7 @@
       "last_updated": null
     },
     {
-      "id": 168117,
+      "id": 169257,
       "provider_id": 120,
       "provider_name": "SKYMESH",
       "provider_website": "https://www.skymesh.net.au/",
@@ -2648,7 +2477,7 @@
       "last_updated": null
     },
     {
-      "id": 168122,
+      "id": 169262,
       "provider_id": 122,
       "provider_name": "SPINTEL",
       "provider_website": "https://www.spintel.net.au/",
@@ -2667,7 +2496,7 @@
       "last_updated": null
     },
     {
-      "id": 168178,
+      "id": 169309,
       "provider_id": 144,
       "provider_name": "VEETEL",
       "provider_website": "http://www.veetel.com.au/",
@@ -2686,7 +2515,7 @@
       "last_updated": null
     },
     {
-      "id": 168573,
+      "id": 169708,
       "provider_id": 120,
       "provider_name": "SKYMESH",
       "provider_website": "https://www.skymesh.net.au/",
@@ -2705,45 +2534,7 @@
       "last_updated": null
     },
     {
-      "id": 167759,
-      "provider_id": 1,
-      "provider_name": "10MATES",
-      "provider_website": "https://10mates.com.au/",
-      "plan_name": "Zero Frills 100",
-      "monthly_price": 94.99,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 100,
-      "upload_speed": 40,
-      "speed_tier": "100/40",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 10.0,
-      "promo_duration": 1,
-      "promo_details": "$10.00 off 1mo",
-      "last_updated": null
-    },
-    {
-      "id": 167760,
-      "provider_id": 1,
-      "provider_name": "10MATES",
-      "provider_website": "https://10mates.com.au/",
-      "plan_name": "Zero Frills 250",
-      "monthly_price": 94.99,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 250,
-      "upload_speed": 25,
-      "speed_tier": "250/25",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 10.0,
-      "promo_duration": 1,
-      "promo_details": "$10.00 off 1mo",
-      "last_updated": null
-    },
-    {
-      "id": 167945,
+      "id": 169084,
       "provider_id": 72,
       "provider_name": "IINET",
       "provider_website": "https://www.iinet.net.au/",
@@ -2762,7 +2553,7 @@
       "last_updated": null
     },
     {
-      "id": 168164,
+      "id": 169295,
       "provider_id": 138,
       "provider_name": "TPG",
       "provider_website": "https://www.tpg.com.au/",
@@ -2781,7 +2572,7 @@
       "last_updated": null
     },
     {
-      "id": 168165,
+      "id": 169296,
       "provider_id": 138,
       "provider_name": "TPG",
       "provider_website": "https://www.tpg.com.au/",
@@ -2800,7 +2591,7 @@
       "last_updated": null
     },
     {
-      "id": 168187,
+      "id": 169318,
       "provider_id": 147,
       "provider_name": "VOIPEX",
       "provider_website": "https://www.voipex.com.au/",
@@ -2819,7 +2610,7 @@
       "last_updated": null
     },
     {
-      "id": 168188,
+      "id": 169319,
       "provider_id": 147,
       "provider_name": "VOIPEX",
       "provider_website": "https://www.voipex.com.au/",
@@ -2838,7 +2629,7 @@
       "last_updated": null
     },
     {
-      "id": 168191,
+      "id": 169322,
       "provider_id": 147,
       "provider_name": "VOIPEX",
       "provider_website": "https://www.voipex.com.au/",
@@ -2857,7 +2648,7 @@
       "last_updated": null
     },
     {
-      "id": 168242,
+      "id": 169372,
       "provider_id": 157,
       "provider_name": "ELEVATE",
       "provider_website": "https://www.elevateinternet.com.au/",
@@ -2876,7 +2667,7 @@
       "last_updated": null
     },
     {
-      "id": 168244,
+      "id": 169374,
       "provider_id": 157,
       "provider_name": "ELEVATE",
       "provider_website": "https://www.elevateinternet.com.au/",
@@ -2895,7 +2686,7 @@
       "last_updated": null
     },
     {
-      "id": 168621,
+      "id": 169756,
       "provider_id": 177,
       "provider_name": "OCEANDIGI",
       "provider_website": "https://oceandigi.com.au/",
@@ -2914,7 +2705,7 @@
       "last_updated": null
     },
     {
-      "id": 168622,
+      "id": 169757,
       "provider_id": 177,
       "provider_name": "OCEANDIGI",
       "provider_website": "https://oceandigi.com.au/",
@@ -2933,7 +2724,7 @@
       "last_updated": null
     },
     {
-      "id": 168657,
+      "id": 169791,
       "provider_id": 20,
       "provider_name": "AUSSIE BROADBAND",
       "provider_website": "https://www.aussiebroadband.com.au/",
@@ -2952,7 +2743,7 @@
       "last_updated": null
     },
     {
-      "id": 168687,
+      "id": 169821,
       "provider_id": 20,
       "provider_name": "AUSSIE BROADBAND",
       "provider_website": "https://www.aussiebroadband.com.au/",
@@ -2971,7 +2762,7 @@
       "last_updated": null
     },
     {
-      "id": 168755,
+      "id": 169889,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -2990,7 +2781,7 @@
       "last_updated": null
     },
     {
-      "id": 168760,
+      "id": 169894,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -3009,7 +2800,7 @@
       "last_updated": null
     },
     {
-      "id": 168896,
+      "id": 170031,
       "provider_id": 182,
       "provider_name": "PURPLE CONNECT",
       "provider_website": "https://www.elgas.com.au/purple-connect/",
@@ -3028,7 +2819,7 @@
       "last_updated": null
     },
     {
-      "id": 168897,
+      "id": 170032,
       "provider_id": 182,
       "provider_name": "PURPLE CONNECT",
       "provider_website": "https://www.elgas.com.au/purple-connect/",
@@ -3047,7 +2838,7 @@
       "last_updated": null
     },
     {
-      "id": 168890,
+      "id": 170025,
       "provider_id": 181,
       "provider_name": "1ST ENERGY",
       "provider_website": "https://internet.1stenergy.com.au/",
@@ -3066,7 +2857,7 @@
       "last_updated": null
     },
     {
-      "id": 168891,
+      "id": 170026,
       "provider_id": 181,
       "provider_name": "1ST ENERGY",
       "provider_website": "https://internet.1stenergy.com.au/",
@@ -3085,7 +2876,7 @@
       "last_updated": null
     },
     {
-      "id": 168394,
+      "id": 169524,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -3142,7 +2933,7 @@
       "last_updated": null
     },
     {
-      "id": 167984,
+      "id": 169123,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -3161,7 +2952,7 @@
       "last_updated": null
     },
     {
-      "id": 167987,
+      "id": 169126,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -3180,26 +2971,7 @@
       "last_updated": null
     },
     {
-      "id": 168137,
-      "provider_id": 133,
-      "provider_name": "TELSTRA",
-      "provider_website": "https://www.telstra.com.au/",
-      "plan_name": "Basic nbn®",
-      "monthly_price": 97.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 25,
-      "upload_speed": 5,
-      "speed_tier": "25/5",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 48.5,
-      "promo_duration": 2,
-      "promo_details": "$48.50 off 2mo",
-      "last_updated": null
-    },
-    {
-      "id": 168138,
+      "id": 169268,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -3218,7 +2990,26 @@
       "last_updated": null
     },
     {
-      "id": 168290,
+      "id": 169269,
+      "provider_id": 133,
+      "provider_name": "TELSTRA",
+      "provider_website": "https://www.telstra.com.au/",
+      "plan_name": "Basic nbn®",
+      "monthly_price": 97.0,
+      "setup_fee": 0,
+      "contract_length": 0,
+      "download_speed": 25,
+      "upload_speed": 5,
+      "speed_tier": "25/5",
+      "fixed_wireless": false,
+      "promo_type": "discount",
+      "promo_value": 48.5,
+      "promo_duration": 2,
+      "promo_details": "$48.50 off 2mo",
+      "last_updated": null
+    },
+    {
+      "id": 169420,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -3237,7 +3028,7 @@
       "last_updated": null
     },
     {
-      "id": 168537,
+      "id": 169670,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -3256,7 +3047,7 @@
       "last_updated": null
     },
     {
-      "id": 168541,
+      "id": 169674,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -3275,7 +3066,7 @@
       "last_updated": null
     },
     {
-      "id": 168807,
+      "id": 169941,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -3332,7 +3123,7 @@
       "last_updated": null
     },
     {
-      "id": 168564,
+      "id": 169699,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -3351,7 +3142,7 @@
       "last_updated": null
     },
     {
-      "id": 168572,
+      "id": 169707,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -3370,7 +3161,7 @@
       "last_updated": null
     },
     {
-      "id": 168597,
+      "id": 169732,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -3427,7 +3218,7 @@
       "last_updated": null
     },
     {
-      "id": 167883,
+      "id": 169024,
       "provider_id": 55,
       "provider_name": "FANTEL",
       "provider_website": "http://fantel.com.au/",
@@ -3446,7 +3237,7 @@
       "last_updated": null
     },
     {
-      "id": 168045,
+      "id": 169184,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -3465,7 +3256,7 @@
       "last_updated": null
     },
     {
-      "id": 168066,
+      "id": 169205,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -3484,7 +3275,7 @@
       "last_updated": null
     },
     {
-      "id": 168067,
+      "id": 169206,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -3493,7 +3284,7 @@
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 100,
-      "upload_speed": 17,
+      "upload_speed": 18,
       "speed_tier": "100/20",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -3503,7 +3294,7 @@
       "last_updated": null
     },
     {
-      "id": 168143,
+      "id": 169274,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -3522,7 +3313,7 @@
       "last_updated": null
     },
     {
-      "id": 168144,
+      "id": 169275,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -3530,8 +3321,8 @@
       "monthly_price": 99.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 105,
-      "upload_speed": 7,
+      "download_speed": 100,
+      "upload_speed": 20,
       "speed_tier": "100/20",
       "fixed_wireless": true,
       "promo_type": "discount",
@@ -3541,7 +3332,7 @@
       "last_updated": null
     },
     {
-      "id": 168148,
+      "id": 169279,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -3560,7 +3351,7 @@
       "last_updated": null
     },
     {
-      "id": 168149,
+      "id": 169280,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -3568,9 +3359,9 @@
       "monthly_price": 99.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 183,
-      "upload_speed": 14,
-      "speed_tier": "250/25",
+      "download_speed": 250,
+      "upload_speed": 20,
+      "speed_tier": "250/20",
       "fixed_wireless": true,
       "promo_type": "discount",
       "promo_value": 49.5,
@@ -3579,7 +3370,7 @@
       "last_updated": null
     },
     {
-      "id": 168179,
+      "id": 169310,
       "provider_id": 146,
       "provider_name": "VODAFONE",
       "provider_website": "https://www.vodafone.com.au/",
@@ -3598,7 +3389,7 @@
       "last_updated": null
     },
     {
-      "id": 168207,
+      "id": 169338,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -3617,7 +3408,7 @@
       "last_updated": null
     },
     {
-      "id": 168386,
+      "id": 169516,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -3636,7 +3427,7 @@
       "last_updated": null
     },
     {
-      "id": 168405,
+      "id": 169535,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -3655,7 +3446,7 @@
       "last_updated": null
     },
     {
-      "id": 168406,
+      "id": 169536,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -3674,7 +3465,7 @@
       "last_updated": null
     },
     {
-      "id": 168412,
+      "id": 169542,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -3693,7 +3484,7 @@
       "last_updated": null
     },
     {
-      "id": 168413,
+      "id": 169543,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -3712,7 +3503,7 @@
       "last_updated": null
     },
     {
-      "id": 168427,
+      "id": 169557,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -3731,7 +3522,7 @@
       "last_updated": null
     },
     {
-      "id": 168498,
+      "id": 169627,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -3750,7 +3541,7 @@
       "last_updated": null
     },
     {
-      "id": 168658,
+      "id": 169792,
       "provider_id": 20,
       "provider_name": "AUSSIE BROADBAND",
       "provider_website": "https://www.aussiebroadband.com.au/",
@@ -3769,7 +3560,7 @@
       "last_updated": null
     },
     {
-      "id": 168660,
+      "id": 169794,
       "provider_id": 20,
       "provider_name": "AUSSIE BROADBAND",
       "provider_website": "https://www.aussiebroadband.com.au/",
@@ -3788,7 +3579,7 @@
       "last_updated": null
     },
     {
-      "id": 168688,
+      "id": 169822,
       "provider_id": 20,
       "provider_name": "AUSSIE BROADBAND",
       "provider_website": "https://www.aussiebroadband.com.au/",
@@ -3807,7 +3598,7 @@
       "last_updated": null
     },
     {
-      "id": 168764,
+      "id": 169898,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -3826,7 +3617,7 @@
       "last_updated": null
     },
     {
-      "id": 168810,
+      "id": 169944,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -3845,7 +3636,7 @@
       "last_updated": null
     },
     {
-      "id": 168812,
+      "id": 169946,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -3864,7 +3655,7 @@
       "last_updated": null
     },
     {
-      "id": 168861,
+      "id": 169996,
       "provider_id": 122,
       "provider_name": "SPINTEL",
       "provider_website": "https://www.spintel.net.au/",
@@ -3883,7 +3674,7 @@
       "last_updated": null
     },
     {
-      "id": 168785,
+      "id": 169919,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -3892,7 +3683,7 @@
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 100,
-      "upload_speed": 20,
+      "upload_speed": 17,
       "speed_tier": "100/20",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -3902,7 +3693,7 @@
       "last_updated": null
     },
     {
-      "id": 168787,
+      "id": 169921,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -3921,7 +3712,7 @@
       "last_updated": null
     },
     {
-      "id": 167780,
+      "id": 168923,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
@@ -3940,7 +3731,7 @@
       "last_updated": null
     },
     {
-      "id": 167781,
+      "id": 168924,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
@@ -3959,7 +3750,7 @@
       "last_updated": null
     },
     {
-      "id": 168118,
+      "id": 169258,
       "provider_id": 120,
       "provider_name": "SKYMESH",
       "provider_website": "https://www.skymesh.net.au/",
@@ -3978,7 +3769,7 @@
       "last_updated": null
     },
     {
-      "id": 168119,
+      "id": 169259,
       "provider_id": 120,
       "provider_name": "SKYMESH",
       "provider_website": "https://www.skymesh.net.au/",
@@ -3997,7 +3788,7 @@
       "last_updated": null
     },
     {
-      "id": 168574,
+      "id": 169709,
       "provider_id": 120,
       "provider_name": "SKYMESH",
       "provider_website": "https://www.skymesh.net.au/",
@@ -4005,8 +3796,8 @@
       "monthly_price": 99.95,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 250,
-      "upload_speed": 20,
+      "download_speed": 200,
+      "upload_speed": 8,
       "speed_tier": "250/20",
       "fixed_wireless": true,
       "promo_type": "discount",
@@ -4035,7 +3826,7 @@
       "last_updated": null
     },
     {
-      "id": 167861,
+      "id": 169004,
       "provider_id": 48,
       "provider_name": "DODO",
       "provider_website": "https://www.dodo.com/",
@@ -4054,7 +3845,7 @@
       "last_updated": null
     },
     {
-      "id": 167954,
+      "id": 169093,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -4073,7 +3864,7 @@
       "last_updated": null
     },
     {
-      "id": 168488,
+      "id": 169617,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -4092,7 +3883,7 @@
       "last_updated": null
     },
     {
-      "id": 168491,
+      "id": 169620,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -4111,7 +3902,7 @@
       "last_updated": null
     },
     {
-      "id": 168027,
+      "id": 169166,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -4119,8 +3910,8 @@
       "monthly_price": 100.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 100,
-      "upload_speed": 20,
+      "download_speed": 97,
+      "upload_speed": 19,
       "speed_tier": "100/20",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -4130,7 +3921,7 @@
       "last_updated": null
     },
     {
-      "id": 168028,
+      "id": 169167,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -4138,8 +3929,8 @@
       "monthly_price": 100.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 500,
-      "upload_speed": 50,
+      "download_speed": 485,
+      "upload_speed": 46,
       "speed_tier": "500/50",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -4149,7 +3940,7 @@
       "last_updated": null
     },
     {
-      "id": 168243,
+      "id": 169373,
       "provider_id": 157,
       "provider_name": "ELEVATE",
       "provider_website": "https://www.elevateinternet.com.au/",
@@ -4168,7 +3959,7 @@
       "last_updated": null
     },
     {
-      "id": 168277,
+      "id": 169407,
       "provider_id": 161,
       "provider_name": "AMAYSIM",
       "provider_website": "https://www.amaysim.com.au/",
@@ -4187,7 +3978,7 @@
       "last_updated": null
     },
     {
-      "id": 168747,
+      "id": 169881,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -4206,7 +3997,7 @@
       "last_updated": null
     },
     {
-      "id": 168844,
+      "id": 169979,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -4225,7 +4016,7 @@
       "last_updated": null
     },
     {
-      "id": 168262,
+      "id": 169392,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -4282,7 +4073,7 @@
       "last_updated": null
     },
     {
-      "id": 168206,
+      "id": 169337,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -4339,7 +4130,7 @@
       "last_updated": null
     },
     {
-      "id": 167985,
+      "id": 169124,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -4358,7 +4149,7 @@
       "last_updated": null
     },
     {
-      "id": 168180,
+      "id": 169311,
       "provider_id": 146,
       "provider_name": "VODAFONE",
       "provider_website": "https://www.vodafone.com.au/",
@@ -4377,7 +4168,7 @@
       "last_updated": null
     },
     {
-      "id": 168270,
+      "id": 169400,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -4396,7 +4187,7 @@
       "last_updated": null
     },
     {
-      "id": 168538,
+      "id": 169671,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -4415,7 +4206,7 @@
       "last_updated": null
     },
     {
-      "id": 168864,
+      "id": 169999,
       "provider_id": 122,
       "provider_name": "SPINTEL",
       "provider_website": "https://www.spintel.net.au/",
@@ -4434,45 +4225,7 @@
       "last_updated": null
     },
     {
-      "id": 168882,
-      "provider_id": 128,
-      "provider_name": "SWOOP",
-      "provider_website": "https://swoop.com.au/",
-      "plan_name": "Business nbn 250/100",
-      "monthly_price": 104.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 250,
-      "upload_speed": 100,
-      "speed_tier": "250/100",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 22.0,
-      "promo_duration": 6,
-      "promo_details": "$22.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 168886,
-      "provider_id": 128,
-      "provider_name": "SWOOP",
-      "provider_website": "https://swoop.com.au/",
-      "plan_name": "Swoop Business Fixed Wireless 120/20",
-      "monthly_price": 104.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 120,
-      "upload_speed": 20,
-      "speed_tier": "120/20",
-      "fixed_wireless": true,
-      "promo_type": "discount",
-      "promo_value": 20.0,
-      "promo_duration": 6,
-      "promo_details": "$20.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 168281,
+      "id": 169411,
       "provider_id": 130,
       "provider_name": "TANGERINE TELECOM",
       "provider_website": "https://www.tangerine.com.au/",
@@ -4481,7 +4234,7 @@
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 400,
-      "upload_speed": 40,
+      "upload_speed": 10,
       "speed_tier": "400/40",
       "fixed_wireless": true,
       "promo_type": "discount",
@@ -4491,7 +4244,7 @@
       "last_updated": null
     },
     {
-      "id": 168123,
+      "id": 169263,
       "provider_id": 122,
       "provider_name": "SPINTEL",
       "provider_website": "https://www.spintel.net.au/",
@@ -4510,7 +4263,7 @@
       "last_updated": null
     },
     {
-      "id": 168376,
+      "id": 169506,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
@@ -4529,7 +4282,7 @@
       "last_updated": null
     },
     {
-      "id": 168377,
+      "id": 169507,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
@@ -4548,7 +4301,7 @@
       "last_updated": null
     },
     {
-      "id": 167948,
+      "id": 169087,
       "provider_id": 72,
       "provider_name": "IINET",
       "provider_website": "https://www.iinet.net.au/",
@@ -4567,7 +4320,7 @@
       "last_updated": null
     },
     {
-      "id": 168168,
+      "id": 169299,
       "provider_id": 138,
       "provider_name": "TPG",
       "provider_website": "https://www.tpg.com.au/",
@@ -4586,7 +4339,7 @@
       "last_updated": null
     },
     {
-      "id": 167981,
+      "id": 169120,
       "provider_id": 84,
       "provider_name": "LAUNTEL",
       "provider_website": "https://launtel.net.au/",
@@ -4605,7 +4358,7 @@
       "last_updated": null
     },
     {
-      "id": 168245,
+      "id": 169375,
       "provider_id": 157,
       "provider_name": "ELEVATE",
       "provider_website": "https://www.elevateinternet.com.au/",
@@ -4624,7 +4377,7 @@
       "last_updated": null
     },
     {
-      "id": 168418,
+      "id": 169548,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -4643,7 +4396,7 @@
       "last_updated": null
     },
     {
-      "id": 168497,
+      "id": 169626,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -4662,7 +4415,7 @@
       "last_updated": null
     },
     {
-      "id": 168754,
+      "id": 169888,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -4681,7 +4434,7 @@
       "last_updated": null
     },
     {
-      "id": 168417,
+      "id": 169547,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -4700,7 +4453,7 @@
       "last_updated": null
     },
     {
-      "id": 167972,
+      "id": 169111,
       "provider_id": 84,
       "provider_name": "LAUNTEL",
       "provider_website": "https://launtel.net.au/",
@@ -4719,7 +4472,7 @@
       "last_updated": null
     },
     {
-      "id": 167989,
+      "id": 169128,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -4738,7 +4491,7 @@
       "last_updated": null
     },
     {
-      "id": 168065,
+      "id": 169204,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -4757,7 +4510,7 @@
       "last_updated": null
     },
     {
-      "id": 168291,
+      "id": 169421,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -4776,7 +4529,7 @@
       "last_updated": null
     },
     {
-      "id": 168404,
+      "id": 169534,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -4795,7 +4548,7 @@
       "last_updated": null
     },
     {
-      "id": 168539,
+      "id": 169672,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -4814,7 +4567,7 @@
       "last_updated": null
     },
     {
-      "id": 168543,
+      "id": 169676,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -4833,7 +4586,7 @@
       "last_updated": null
     },
     {
-      "id": 168565,
+      "id": 169700,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -4852,7 +4605,7 @@
       "last_updated": null
     },
     {
-      "id": 168598,
+      "id": 169733,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -4871,7 +4624,7 @@
       "last_updated": null
     },
     {
-      "id": 168620,
+      "id": 169755,
       "provider_id": 177,
       "provider_name": "OCEANDIGI",
       "provider_website": "https://oceandigi.com.au/",
@@ -4947,7 +4700,7 @@
       "last_updated": null
     },
     {
-      "id": 167884,
+      "id": 169025,
       "provider_id": 55,
       "provider_name": "FANTEL",
       "provider_website": "http://fantel.com.au/",
@@ -4966,7 +4719,7 @@
       "last_updated": null
     },
     {
-      "id": 167885,
+      "id": 169026,
       "provider_id": 55,
       "provider_name": "FANTEL",
       "provider_website": "http://fantel.com.au/",
@@ -4985,7 +4738,7 @@
       "last_updated": null
     },
     {
-      "id": 168208,
+      "id": 169339,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -5004,7 +4757,7 @@
       "last_updated": null
     },
     {
-      "id": 168271,
+      "id": 169401,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -5023,7 +4776,7 @@
       "last_updated": null
     },
     {
-      "id": 168272,
+      "id": 169402,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -5042,7 +4795,7 @@
       "last_updated": null
     },
     {
-      "id": 168414,
+      "id": 169544,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -5061,7 +4814,7 @@
       "last_updated": null
     },
     {
-      "id": 168763,
+      "id": 169897,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -5080,7 +4833,7 @@
       "last_updated": null
     },
     {
-      "id": 168898,
+      "id": 170033,
       "provider_id": 182,
       "provider_name": "PURPLE CONNECT",
       "provider_website": "https://www.elgas.com.au/purple-connect/",
@@ -5099,7 +4852,7 @@
       "last_updated": null
     },
     {
-      "id": 167896,
+      "id": 169039,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -5118,7 +4871,7 @@
       "last_updated": null
     },
     {
-      "id": 168492,
+      "id": 169621,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -5137,7 +4890,7 @@
       "last_updated": null
     },
     {
-      "id": 167862,
+      "id": 169005,
       "provider_id": 48,
       "provider_name": "DODO",
       "provider_website": "https://www.dodo.com/",
@@ -5156,7 +4909,7 @@
       "last_updated": null
     },
     {
-      "id": 167955,
+      "id": 169094,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -5175,7 +4928,7 @@
       "last_updated": null
     },
     {
-      "id": 168489,
+      "id": 169618,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -5194,26 +4947,7 @@
       "last_updated": null
     },
     {
-      "id": 167762,
-      "provider_id": 1,
-      "provider_name": "10MATES",
-      "provider_website": "https://10mates.com.au/",
-      "plan_name": "Peak 50",
-      "monthly_price": 110.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 50,
-      "upload_speed": 20,
-      "speed_tier": "50/20",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 10.0,
-      "promo_duration": 1,
-      "promo_details": "$10.00 off 1mo",
-      "last_updated": null
-    },
-    {
-      "id": 167986,
+      "id": 169125,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -5232,7 +4966,7 @@
       "last_updated": null
     },
     {
-      "id": 168026,
+      "id": 169165,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -5240,8 +4974,8 @@
       "monthly_price": 110.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 100,
-      "upload_speed": 40,
+      "download_speed": 97,
+      "upload_speed": 36,
       "speed_tier": "100/40",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -5251,7 +4985,7 @@
       "last_updated": null
     },
     {
-      "id": 168278,
+      "id": 169408,
       "provider_id": 161,
       "provider_name": "AMAYSIM",
       "provider_website": "https://www.amaysim.com.au/",
@@ -5270,7 +5004,7 @@
       "last_updated": null
     },
     {
-      "id": 168496,
+      "id": 169625,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -5289,7 +5023,7 @@
       "last_updated": null
     },
     {
-      "id": 168540,
+      "id": 169673,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -5308,7 +5042,7 @@
       "last_updated": null
     },
     {
-      "id": 168819,
+      "id": 169953,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -5327,7 +5061,7 @@
       "last_updated": null
     },
     {
-      "id": 168821,
+      "id": 169955,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -5346,7 +5080,7 @@
       "last_updated": null
     },
     {
-      "id": 168822,
+      "id": 169956,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -5365,18 +5099,18 @@
       "last_updated": null
     },
     {
-      "id": 168381,
+      "id": 169511,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
-      "plan_name": "Super Fast",
+      "plan_name": "Fixed Wireless Super Fast",
       "monthly_price": 112.95,
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 400,
       "upload_speed": 40,
       "speed_tier": "400/40",
-      "fixed_wireless": false,
+      "fixed_wireless": true,
       "promo_type": "discount",
       "promo_value": 30.0,
       "promo_duration": 6,
@@ -5403,7 +5137,7 @@
       "last_updated": null
     },
     {
-      "id": 168141,
+      "id": 169272,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -5422,7 +5156,7 @@
       "last_updated": null
     },
     {
-      "id": 168142,
+      "id": 169273,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -5430,8 +5164,8 @@
       "monthly_price": 113.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 105,
-      "upload_speed": 7,
+      "download_speed": 100,
+      "upload_speed": 20,
       "speed_tier": "100/20",
       "fixed_wireless": true,
       "promo_type": "discount",
@@ -5441,7 +5175,7 @@
       "last_updated": null
     },
     {
-      "id": 168145,
+      "id": 169276,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -5460,7 +5194,7 @@
       "last_updated": null
     },
     {
-      "id": 168146,
+      "id": 169277,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -5479,7 +5213,7 @@
       "last_updated": null
     },
     {
-      "id": 168147,
+      "id": 169278,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -5487,9 +5221,9 @@
       "monthly_price": 113.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 183,
-      "upload_speed": 14,
-      "speed_tier": "250/25",
+      "download_speed": 250,
+      "upload_speed": 20,
+      "speed_tier": "250/20",
       "fixed_wireless": true,
       "promo_type": "discount",
       "promo_value": 56.5,
@@ -5498,7 +5232,7 @@
       "last_updated": null
     },
     {
-      "id": 168809,
+      "id": 169943,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -5517,7 +5251,7 @@
       "last_updated": null
     },
     {
-      "id": 168811,
+      "id": 169945,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -5536,7 +5270,7 @@
       "last_updated": null
     },
     {
-      "id": 168263,
+      "id": 169393,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -5555,7 +5289,7 @@
       "last_updated": null
     },
     {
-      "id": 168265,
+      "id": 169395,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -5574,7 +5308,7 @@
       "last_updated": null
     },
     {
-      "id": 168395,
+      "id": 169525,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -5593,7 +5327,7 @@
       "last_updated": null
     },
     {
-      "id": 168049,
+      "id": 169188,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -5612,7 +5346,7 @@
       "last_updated": null
     },
     {
-      "id": 168050,
+      "id": 169189,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -5631,7 +5365,7 @@
       "last_updated": null
     },
     {
-      "id": 168181,
+      "id": 169312,
       "provider_id": 146,
       "provider_name": "VODAFONE",
       "provider_website": "https://www.vodafone.com.au/",
@@ -5650,7 +5384,7 @@
       "last_updated": null
     },
     {
-      "id": 168209,
+      "id": 169340,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -5669,7 +5403,7 @@
       "last_updated": null
     },
     {
-      "id": 168384,
+      "id": 169514,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -5688,7 +5422,7 @@
       "last_updated": null
     },
     {
-      "id": 168385,
+      "id": 169515,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -5707,7 +5441,7 @@
       "last_updated": null
     },
     {
-      "id": 168415,
+      "id": 169545,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -5726,7 +5460,7 @@
       "last_updated": null
     },
     {
-      "id": 168420,
+      "id": 169550,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -5745,7 +5479,7 @@
       "last_updated": null
     },
     {
-      "id": 168865,
+      "id": 170000,
       "provider_id": 122,
       "provider_name": "SPINTEL",
       "provider_website": "https://www.spintel.net.au/",
@@ -5764,7 +5498,7 @@
       "last_updated": null
     },
     {
-      "id": 168793,
+      "id": 169927,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -5783,7 +5517,7 @@
       "last_updated": null
     },
     {
-      "id": 167782,
+      "id": 168925,
       "provider_id": 6,
       "provider_name": "ACTIV8ME",
       "provider_website": "https://www.activ8me.net.au/",
@@ -5802,7 +5536,7 @@
       "last_updated": null
     },
     {
-      "id": 168575,
+      "id": 169710,
       "provider_id": 120,
       "provider_name": "SKYMESH",
       "provider_website": "https://www.skymesh.net.au/",
@@ -5811,7 +5545,7 @@
       "setup_fee": 0,
       "contract_length": 0,
       "download_speed": 400,
-      "upload_speed": 40,
+      "upload_speed": 10,
       "speed_tier": "400/40",
       "fixed_wireless": true,
       "promo_type": "discount",
@@ -5821,7 +5555,7 @@
       "last_updated": null
     },
     {
-      "id": 167949,
+      "id": 169088,
       "provider_id": 72,
       "provider_name": "IINET",
       "provider_website": "https://www.iinet.net.au/",
@@ -5840,7 +5574,7 @@
       "last_updated": null
     },
     {
-      "id": 168169,
+      "id": 169300,
       "provider_id": 138,
       "provider_name": "TPG",
       "provider_website": "https://www.tpg.com.au/",
@@ -5859,7 +5593,7 @@
       "last_updated": null
     },
     {
-      "id": 168189,
+      "id": 169320,
       "provider_id": 147,
       "provider_name": "VOIPEX",
       "provider_website": "https://www.voipex.com.au/",
@@ -5878,7 +5612,7 @@
       "last_updated": null
     },
     {
-      "id": 168759,
+      "id": 169893,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -5897,7 +5631,7 @@
       "last_updated": null
     },
     {
-      "id": 168264,
+      "id": 169394,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -5916,7 +5650,7 @@
       "last_updated": null
     },
     {
-      "id": 167990,
+      "id": 169129,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -5935,7 +5669,7 @@
       "last_updated": null
     },
     {
-      "id": 168048,
+      "id": 169187,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -5954,7 +5688,7 @@
       "last_updated": null
     },
     {
-      "id": 168388,
+      "id": 169518,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -5973,26 +5707,7 @@
       "last_updated": null
     },
     {
-      "id": 168432,
-      "provider_id": 128,
-      "provider_name": "SWOOP",
-      "provider_website": "https://swoop.com.au/",
-      "plan_name": "Swoop Fixed Wireless 250/100",
-      "monthly_price": 119.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 250,
-      "upload_speed": 100,
-      "speed_tier": "250/100",
-      "fixed_wireless": true,
-      "promo_type": "discount",
-      "promo_value": 25.0,
-      "promo_duration": 6,
-      "promo_details": "$25.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 168544,
+      "id": 169677,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -6011,7 +5726,7 @@
       "last_updated": null
     },
     {
-      "id": 168758,
+      "id": 169892,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -6030,7 +5745,7 @@
       "last_updated": null
     },
     {
-      "id": 168266,
+      "id": 169396,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -6049,7 +5764,7 @@
       "last_updated": null
     },
     {
-      "id": 168396,
+      "id": 169526,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -6068,7 +5783,7 @@
       "last_updated": null
     },
     {
-      "id": 168788,
+      "id": 169922,
       "provider_id": 57,
       "provider_name": "FLIP",
       "provider_website": "https://www.flipconnect.com.au",
@@ -6087,7 +5802,7 @@
       "last_updated": null
     },
     {
-      "id": 167977,
+      "id": 169116,
       "provider_id": 84,
       "provider_name": "LAUNTEL",
       "provider_website": "https://launtel.net.au/",
@@ -6106,7 +5821,7 @@
       "last_updated": null
     },
     {
-      "id": 168064,
+      "id": 169203,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -6125,7 +5840,7 @@
       "last_updated": null
     },
     {
-      "id": 168246,
+      "id": 169376,
       "provider_id": 157,
       "provider_name": "ELEVATE",
       "provider_website": "https://www.elevateinternet.com.au/",
@@ -6144,7 +5859,7 @@
       "last_updated": null
     },
     {
-      "id": 168403,
+      "id": 169533,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -6163,7 +5878,7 @@
       "last_updated": null
     },
     {
-      "id": 168619,
+      "id": 169754,
       "provider_id": 177,
       "provider_name": "OCEANDIGI",
       "provider_website": "https://oceandigi.com.au/",
@@ -6182,7 +5897,7 @@
       "last_updated": null
     },
     {
-      "id": 168841,
+      "id": 169976,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -6201,7 +5916,7 @@
       "last_updated": null
     },
     {
-      "id": 168843,
+      "id": 169978,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -6220,7 +5935,7 @@
       "last_updated": null
     },
     {
-      "id": 168892,
+      "id": 170027,
       "provider_id": 181,
       "provider_name": "1ST ENERGY",
       "provider_website": "https://internet.1stenergy.com.au/",
@@ -6239,7 +5954,7 @@
       "last_updated": null
     },
     {
-      "id": 168863,
+      "id": 169998,
       "provider_id": 122,
       "provider_name": "SPINTEL",
       "provider_website": "https://www.spintel.net.au/",
@@ -6258,7 +5973,7 @@
       "last_updated": null
     },
     {
-      "id": 168421,
+      "id": 169551,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -6277,26 +5992,7 @@
       "last_updated": null
     },
     {
-      "id": 168883,
-      "provider_id": 128,
-      "provider_name": "SWOOP",
-      "provider_website": "https://swoop.com.au/",
-      "plan_name": "Business nbn 500/200",
-      "monthly_price": 124.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 500,
-      "upload_speed": 200,
-      "speed_tier": "500/200",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 15.0,
-      "promo_duration": 6,
-      "promo_details": "$15.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 168029,
+      "id": 169168,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -6304,8 +6000,8 @@
       "monthly_price": 125.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 750,
-      "upload_speed": 50,
+      "download_speed": 713,
+      "upload_speed": 46,
       "speed_tier": "750/50",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -6315,7 +6011,7 @@
       "last_updated": null
     },
     {
-      "id": 168748,
+      "id": 169882,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -6334,7 +6030,7 @@
       "last_updated": null
     },
     {
-      "id": 168817,
+      "id": 169951,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -6353,7 +6049,7 @@
       "last_updated": null
     },
     {
-      "id": 168818,
+      "id": 169952,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -6372,7 +6068,7 @@
       "last_updated": null
     },
     {
-      "id": 168820,
+      "id": 169954,
       "provider_id": 133,
       "provider_name": "TELSTRA",
       "provider_website": "https://www.telstra.com.au/",
@@ -6391,7 +6087,7 @@
       "last_updated": null
     },
     {
-      "id": 167973,
+      "id": 169112,
       "provider_id": 84,
       "provider_name": "LAUNTEL",
       "provider_website": "https://launtel.net.au/",
@@ -6410,7 +6106,7 @@
       "last_updated": null
     },
     {
-      "id": 168030,
+      "id": 169169,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -6418,8 +6114,8 @@
       "monthly_price": 126.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 1000,
-      "upload_speed": 100,
+      "download_speed": 913,
+      "upload_speed": 94,
       "speed_tier": "1000/100",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -6448,7 +6144,7 @@
       "last_updated": null
     },
     {
-      "id": 168419,
+      "id": 169549,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -6505,7 +6201,7 @@
       "last_updated": null
     },
     {
-      "id": 168046,
+      "id": 169185,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -6524,7 +6220,7 @@
       "last_updated": null
     },
     {
-      "id": 168389,
+      "id": 169519,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -6543,7 +6239,7 @@
       "last_updated": null
     },
     {
-      "id": 168428,
+      "id": 169558,
       "provider_id": 128,
       "provider_name": "SWOOP",
       "provider_website": "https://swoop.com.au/",
@@ -6562,7 +6258,7 @@
       "last_updated": null
     },
     {
-      "id": 168757,
+      "id": 169891,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -6581,26 +6277,7 @@
       "last_updated": null
     },
     {
-      "id": 168887,
-      "provider_id": 128,
-      "provider_name": "SWOOP",
-      "provider_website": "https://swoop.com.au/",
-      "plan_name": "Swoop Business Fixed Wireless 250/100",
-      "monthly_price": 129.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 250,
-      "upload_speed": 100,
-      "speed_tier": "250/100",
-      "fixed_wireless": true,
-      "promo_type": "discount",
-      "promo_value": 20.0,
-      "promo_duration": 6,
-      "promo_details": "$20.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 168493,
+      "id": 169622,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -6619,26 +6296,7 @@
       "last_updated": null
     },
     {
-      "id": 167763,
-      "provider_id": 1,
-      "provider_name": "10MATES",
-      "provider_website": "https://10mates.com.au/",
-      "plan_name": "Elite 100",
-      "monthly_price": 130.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 100,
-      "upload_speed": 40,
-      "speed_tier": "100/40",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 10.0,
-      "promo_duration": 1,
-      "promo_details": "$10.00 off 1mo",
-      "last_updated": null
-    },
-    {
-      "id": 167988,
+      "id": 169127,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -6657,7 +6315,7 @@
       "last_updated": null
     },
     {
-      "id": 168495,
+      "id": 169624,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -6676,7 +6334,7 @@
       "last_updated": null
     },
     {
-      "id": 168542,
+      "id": 169675,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -6695,7 +6353,7 @@
       "last_updated": null
     },
     {
-      "id": 168839,
+      "id": 169974,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -6714,7 +6372,7 @@
       "last_updated": null
     },
     {
-      "id": 168267,
+      "id": 169397,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -6733,7 +6391,7 @@
       "last_updated": null
     },
     {
-      "id": 168397,
+      "id": 169527,
       "provider_id": 159,
       "provider_name": "OZOT",
       "provider_website": "https://ozot.com.au/",
@@ -6771,7 +6429,7 @@
       "last_updated": null
     },
     {
-      "id": 167974,
+      "id": 169113,
       "provider_id": 84,
       "provider_name": "LAUNTEL",
       "provider_website": "https://launtel.net.au/",
@@ -6790,7 +6448,7 @@
       "last_updated": null
     },
     {
-      "id": 168753,
+      "id": 169887,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -6809,7 +6467,7 @@
       "last_updated": null
     },
     {
-      "id": 168051,
+      "id": 169190,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -6828,7 +6486,7 @@
       "last_updated": null
     },
     {
-      "id": 168387,
+      "id": 169517,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -6847,7 +6505,7 @@
       "last_updated": null
     },
     {
-      "id": 168893,
+      "id": 170028,
       "provider_id": 181,
       "provider_name": "1ST ENERGY",
       "provider_website": "https://internet.1stenergy.com.au/",
@@ -6866,7 +6524,7 @@
       "last_updated": null
     },
     {
-      "id": 167880,
+      "id": 169023,
       "provider_id": 55,
       "provider_name": "FANTEL",
       "provider_website": "http://fantel.com.au/",
@@ -6885,7 +6543,7 @@
       "last_updated": null
     },
     {
-      "id": 167886,
+      "id": 169027,
       "provider_id": 55,
       "provider_name": "FANTEL",
       "provider_website": "http://fantel.com.au/",
@@ -6904,7 +6562,7 @@
       "last_updated": null
     },
     {
-      "id": 168762,
+      "id": 169896,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -6923,7 +6581,7 @@
       "last_updated": null
     },
     {
-      "id": 168072,
+      "id": 169212,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -6942,7 +6600,7 @@
       "last_updated": null
     },
     {
-      "id": 168840,
+      "id": 169975,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -6961,7 +6619,7 @@
       "last_updated": null
     },
     {
-      "id": 167978,
+      "id": 169117,
       "provider_id": 84,
       "provider_name": "LAUNTEL",
       "provider_website": "https://launtel.net.au/",
@@ -6980,7 +6638,7 @@
       "last_updated": null
     },
     {
-      "id": 168866,
+      "id": 170001,
       "provider_id": 122,
       "provider_name": "SPINTEL",
       "provider_website": "https://www.spintel.net.au/",
@@ -6999,26 +6657,7 @@
       "last_updated": null
     },
     {
-      "id": 168884,
-      "provider_id": 128,
-      "provider_name": "SWOOP",
-      "provider_website": "https://swoop.com.au/",
-      "plan_name": "Business nbn 1000/400",
-      "monthly_price": 144.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 1000,
-      "upload_speed": 400,
-      "speed_tier": "1000/400",
-      "fixed_wireless": false,
-      "promo_type": "discount",
-      "promo_value": 15.0,
-      "promo_duration": 6,
-      "promo_details": "$15.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 168422,
+      "id": 169552,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -7056,26 +6695,7 @@
       "last_updated": null
     },
     {
-      "id": 168888,
-      "provider_id": 128,
-      "provider_name": "SWOOP",
-      "provider_website": "https://swoop.com.au/",
-      "plan_name": "Swoop Business Fixed Wireless 500/200",
-      "monthly_price": 149.0,
-      "setup_fee": 0,
-      "contract_length": 0,
-      "download_speed": 500,
-      "upload_speed": 200,
-      "speed_tier": "500/200",
-      "fixed_wireless": true,
-      "promo_type": "discount",
-      "promo_value": 20.0,
-      "promo_duration": 6,
-      "promo_details": "$20.00 off 6mo",
-      "last_updated": null
-    },
-    {
-      "id": 168494,
+      "id": 169623,
       "provider_id": 73,
       "provider_name": "INFINET BROADBAND",
       "provider_website": "https://www.infinetbroadband.com.au/",
@@ -7094,7 +6714,7 @@
       "last_updated": null
     },
     {
-      "id": 167991,
+      "id": 169130,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -7113,7 +6733,7 @@
       "last_updated": null
     },
     {
-      "id": 168545,
+      "id": 169678,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -7132,7 +6752,7 @@
       "last_updated": null
     },
     {
-      "id": 168761,
+      "id": 169895,
       "provider_id": 167,
       "provider_name": "NATAN",
       "provider_website": "https://natan.com.au/",
@@ -7151,7 +6771,7 @@
       "last_updated": null
     },
     {
-      "id": 168052,
+      "id": 169191,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -7170,7 +6790,7 @@
       "last_updated": null
     },
     {
-      "id": 168071,
+      "id": 169211,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -7189,7 +6809,7 @@
       "last_updated": null
     },
     {
-      "id": 168390,
+      "id": 169520,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -7208,7 +6828,7 @@
       "last_updated": null
     },
     {
-      "id": 168842,
+      "id": 169977,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -7227,7 +6847,7 @@
       "last_updated": null
     },
     {
-      "id": 168566,
+      "id": 169701,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -7246,7 +6866,7 @@
       "last_updated": null
     },
     {
-      "id": 168567,
+      "id": 169702,
       "provider_id": 166,
       "provider_name": "QUOKKA NET",
       "provider_website": "https://quokkanet.au/",
@@ -7265,7 +6885,7 @@
       "last_updated": null
     },
     {
-      "id": 168031,
+      "id": 169170,
       "provider_id": 90,
       "provider_name": "MATE",
       "provider_website": "https://www.letsbemates.com.au",
@@ -7273,8 +6893,8 @@
       "monthly_price": 166.0,
       "setup_fee": 0,
       "contract_length": 0,
-      "download_speed": 2000,
-      "upload_speed": 200,
+      "download_speed": 1831,
+      "upload_speed": 196,
       "speed_tier": "2000/200",
       "fixed_wireless": false,
       "promo_type": "discount",
@@ -7284,7 +6904,7 @@
       "last_updated": null
     },
     {
-      "id": 168210,
+      "id": 169341,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -7303,7 +6923,7 @@
       "last_updated": null
     },
     {
-      "id": 167992,
+      "id": 169131,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -7322,7 +6942,7 @@
       "last_updated": null
     },
     {
-      "id": 167993,
+      "id": 169132,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -7341,7 +6961,7 @@
       "last_updated": null
     },
     {
-      "id": 167979,
+      "id": 169118,
       "provider_id": 84,
       "provider_name": "LAUNTEL",
       "provider_website": "https://launtel.net.au/",
@@ -7360,7 +6980,7 @@
       "last_updated": null
     },
     {
-      "id": 168423,
+      "id": 169553,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -7379,7 +6999,7 @@
       "last_updated": null
     },
     {
-      "id": 168063,
+      "id": 169202,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -7398,7 +7018,7 @@
       "last_updated": null
     },
     {
-      "id": 168402,
+      "id": 169532,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -7417,7 +7037,7 @@
       "last_updated": null
     },
     {
-      "id": 168618,
+      "id": 169753,
       "provider_id": 177,
       "provider_name": "OCEANDIGI",
       "provider_website": "https://oceandigi.com.au/",
@@ -7436,7 +7056,7 @@
       "last_updated": null
     },
     {
-      "id": 168047,
+      "id": 169186,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -7455,7 +7075,7 @@
       "last_updated": null
     },
     {
-      "id": 168391,
+      "id": 169521,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -7474,7 +7094,7 @@
       "last_updated": null
     },
     {
-      "id": 167975,
+      "id": 169114,
       "provider_id": 84,
       "provider_name": "LAUNTEL",
       "provider_website": "https://launtel.net.au/",
@@ -7493,7 +7113,7 @@
       "last_updated": null
     },
     {
-      "id": 167888,
+      "id": 169028,
       "provider_id": 55,
       "provider_name": "FANTEL",
       "provider_website": "http://fantel.com.au/",
@@ -7512,7 +7132,7 @@
       "last_updated": null
     },
     {
-      "id": 168247,
+      "id": 169377,
       "provider_id": 157,
       "provider_name": "ELEVATE",
       "provider_website": "https://www.elevateinternet.com.au/",
@@ -7531,7 +7151,7 @@
       "last_updated": null
     },
     {
-      "id": 168248,
+      "id": 169378,
       "provider_id": 157,
       "provider_name": "ELEVATE",
       "provider_website": "https://www.elevateinternet.com.au/",
@@ -7550,7 +7170,7 @@
       "last_updated": null
     },
     {
-      "id": 167994,
+      "id": 169133,
       "provider_id": 85,
       "provider_name": "LEAPTEL",
       "provider_website": "https://leaptel.com.au/",
@@ -7569,7 +7189,7 @@
       "last_updated": null
     },
     {
-      "id": 168070,
+      "id": 169210,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -7588,7 +7208,7 @@
       "last_updated": null
     },
     {
-      "id": 168838,
+      "id": 169973,
       "provider_id": 108,
       "provider_name": "OCCOM",
       "provider_website": "http://occom.com.au/",
@@ -7607,7 +7227,7 @@
       "last_updated": null
     },
     {
-      "id": 168424,
+      "id": 169554,
       "provider_id": 126,
       "provider_name": "SUPERLOOP",
       "provider_website": "https://superloop.com/",
@@ -7626,7 +7246,7 @@
       "last_updated": null
     },
     {
-      "id": 168053,
+      "id": 169192,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -7645,7 +7265,7 @@
       "last_updated": null
     },
     {
-      "id": 168392,
+      "id": 169522,
       "provider_id": 101,
       "provider_name": "MYOWN TEL",
       "provider_website": "https://www.myowntel.net.au/",
@@ -7664,7 +7284,7 @@
       "last_updated": null
     },
     {
-      "id": 167980,
+      "id": 169119,
       "provider_id": 84,
       "provider_name": "LAUNTEL",
       "provider_website": "https://launtel.net.au/",
@@ -7683,7 +7303,7 @@
       "last_updated": null
     },
     {
-      "id": 168249,
+      "id": 169379,
       "provider_id": 157,
       "provider_name": "ELEVATE",
       "provider_website": "https://www.elevateinternet.com.au/",
@@ -7702,7 +7322,7 @@
       "last_updated": null
     },
     {
-      "id": 167889,
+      "id": 169029,
       "provider_id": 55,
       "provider_name": "FANTEL",
       "provider_website": "http://fantel.com.au/",
